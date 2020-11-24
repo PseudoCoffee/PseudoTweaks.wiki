@@ -161,6 +161,22 @@ Damage numbers will appear purple.<br>
 
 ### Items
 
+#### Slimy Sword
+Sword that severely slows down hit enemies.<br>
+Crafting recipe at an anvil:<br>
+```
+300x Gel<br>
+  1x Purple Dye<br>
+```
+
+#### Flask of Slime
+Melee attacks slow down enemies.<br>
+Crafting recipe at imbuing station:<br>
+```
+ 1x Bottled Water<br>
+20x Gel<br>
+```
+
 #### The Vaccine
 Potion type item.<br>
 Removes all debuffs and grants immunity to all debuffs for 10 seconds.<br>
@@ -295,15 +311,15 @@ Uses power cells<br>
 
 #### Power Cells
 From mk1 to mk5, each multiplies the damage dealt by the Railgun, beam color changes based on damage.<br>
-mk1 ->   1x damage, shoots white beams<br>
-mk2 ->   4x damage, shoots blue beams<br>
-mk3 ->  16x damage, shoots green beams<br>
-mk4 ->  64x damage, shoots purple beams<br>
-mk5 -> 256x damage, shoots yellow beams<br>
+mk1 ->   1x damage, shoots white beams, sold by the Merchant if the player has the Railgun in inventory.<br>
+mk2 ->   4x damage, shoots blue beams, sold by the Arms Dealer in hardmode and if the player has the Railgun in inventory.<br>
+mk3 ->  16x damage, shoots green beams, sold by the Steampunker after defeating any mech boss and if the player has the Railgun in inventory.<br>
+mk4 ->  64x damage, shoots purple beams, sold by the Witch Doctor after defeating Fishron and if the player has the Railgun in inventory.<br>
+mk5 -> 256x damage, shoots yellow beams, sold by the Cyborg after defeating the Moon Lord and if the player has the Railgun in inventory.<br>
 <br>
 
 #### RED
-Overpowered railgun-type that kill everything in one hit and is obtained after doing a puzzle of sorts.<br>
-The guide will give a clues if you have a Railgun in inventory.<br>
+Overpowered railgun-type that kills everything in one hit and is obtained after doing a puzzle of sorts.<br>
+The cyborg will tell you how if you have the Railgun in inventory.<br>
 <br>
 

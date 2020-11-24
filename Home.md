@@ -90,7 +90,6 @@ Extended zoom when paired with sniper scope.<br>
 20% increased ranged damage instead of 10%.<br>
 Increased zoom.<br>
 Includes a laser sight and will draw a red line upon right clicking with most guns when the scope is equipped and will draw the selected weapon in hand.<br>
-<br>
 
 #### Spore Sac
 +50% minion damage and 2 extra minions.<br>
@@ -168,6 +167,7 @@ Crafting recipe at an anvil:<br>
 300x Gel<br>
   1x Purple Dye<br>
 ```
+<br>
 
 #### Flask of Slime
 Melee attacks slow down enemies.<br>
@@ -176,6 +176,7 @@ Crafting recipe at imbuing station:<br>
  1x Bottled Water<br>
 20x Gel<br>
 ```
+<br>
 
 #### The Vaccine
 Potion type item.<br>
@@ -228,6 +229,7 @@ Crafting recipe by hand:<br>
 
 #### Key of Leaves
 Left alone in a chest spawns a jungle Mimic.<br>
+<br>
 
 #### Overloading heart
 Accessory that enhances overheal.<br>
@@ -247,6 +249,7 @@ Crafting recipe at Tinkerer's Workshop:<br>
 1x Celestial Emblem<br>
 1x Celestial Cuffs<br>
 ```
+<br>
 
 #### Bipod<br>
 Crafting ingredient for AWP.<br>

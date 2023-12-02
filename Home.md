@@ -164,8 +164,8 @@ Damage numbers will appear purple.<br>
 Sword that severely slows down hit enemies.<br>
 Crafting recipe at an anvil:<br>
 ```
-300x Gel<br>
-  1x Purple Dye<br>
+300x Gel
+  1x Purple Dye
 ```
 <br>
 
@@ -173,8 +173,8 @@ Crafting recipe at an anvil:<br>
 Melee attacks slow down enemies.<br>
 Crafting recipe at imbuing station:<br>
 ```
- 1x Bottled Water<br>
-20x Gel<br>
+ 1x Bottled Water
+20x Gel
 ```
 <br>
 
@@ -183,18 +183,18 @@ Potion type item.<br>
 Removes all debuffs and grants immunity to all debuffs for 10 seconds.<br>
 Crafting recipe at bottle/alchemy table:<br>
 ```
-5x Bottled Water<br>
-5x Bottled Honey<br>
-1x Blinkroot<br>
-1x Daybloom<br>
-1x Deathweed<br>
-1x Fireblossom<br>
-1x Moonglow<br>
-1x Shiverthorn<br>
-1x Waterleaf<br>
-1x Feather<br>
-1x Fallen Star<br>
-1x Glowing Mushroom<br>
+5x Bottled Water
+5x Bottled Honey
+1x Blinkroot
+1x Daybloom
+1x Deathweed
+1x Fireblossom
+1x Moonglow
+1x Shiverthorn
+1x Waterleaf
+1x Feather
+1x Fallen Star
+1x Glowing Mushroom
 ```
 <br>
 
@@ -202,7 +202,7 @@ Crafting recipe at bottle/alchemy table:<br>
 Grants a random buff or debuff for 5 minutes.<br>
 Crafting recipe at bottle/alchemy table:<br>
 ```
-5x Bottled Water<br>
+5x Bottled Water
 ```
 <br>
 
@@ -212,8 +212,8 @@ Enemies with this debuff take 50% more damage.<br>
 <br>
 Crafting recipe by hand:<br>
 ```
-3x Empty Bottle<br>
-1x Ichor/Cursed Flame<br>
+3x Empty Bottle
+1x Ichor/Cursed Flame
 ```
 <br>
 
@@ -222,8 +222,8 @@ Thrown projectile that inflicts enemies with Milked debuff.<br>
 Hiting enemies with this debuff heals back the player for 15% damage dealth but the enemy takes 33% less damage.<br>
 Crafting recipe by hand:<br>
 ```
-1x P. Jar<br>
-1x Iron/Lead Bar<br>
+1x P. Jar
+1x Iron/Lead Bar
 ```
 <br>
 
@@ -246,17 +246,17 @@ Increased pickup range for mana stars.<br>
 Restores mana when damaged.<br>
 Crafting recipe at Tinkerer's Workshop:<br>
 ```
-1x Celestial Emblem<br>
-1x Celestial Cuffs<br>
+1x Celestial Emblem
+1x Celestial Cuffs
 ```
 <br>
 
 #### Bipod<br>
-Crafting ingredient for AWP.<br>
-Crafting recipe at Mythril Anvil:<br>
+Crafting ingredient for AWP.
+Crafting recipe at Mythril Anvil:
 ```
-10x Iron/Lead Bars<br>
- 5x Soul of Might<br>
+10x Iron/Lead Bars
+ 5x Soul of Might
 ```
 <br>
 
@@ -265,11 +265,11 @@ Similar to Sniper Rifle, 1536 base damage, zooms slightly further than the Snipe
 Has custom sounds.<br>
 Crafting recipe at Mythril Anvil:<br>
 ```
-1x Sniper Rifle<br>
-1x Rifle Scope<br>
-1x Illegal Gun Parts<br>
-1x Bipod<br>
-5x Soul of Fright<br>
+1x Sniper Rifle
+1x Rifle Scope
+1x Illegal Gun Parts
+1x Bipod
+5x Soul of Fright
 ```
 <br>
 
@@ -284,8 +284,8 @@ Deals double damage to enemies that can also go through walls.<br>
 **_DOES NOT GIVE ENEMIES INVULNERABILITY FOR A FEW FRAMES LIKE OTHER PIERCING BULLETS._**<br>
 Crafting recipe at Mythril Anvil: (200x)<br>
 ```
-200x Musket Balls<br>
-  1x Spectre Bar<br>
+200x Musket Balls
+  1x Spectre Bar
 ```
 <br>
 
@@ -295,8 +295,8 @@ Does not damage enemy if it's straight up invulnerable.<br>
 Pierce damage numbers appear as purple.<br>
 Crafting recipe at Mythril Anvil: (400x)<br>
 ```
-400x Empty Bullets<br>
-  1x Armor Bracing<br>
+400x Empty Bullets
+  1x Armor Bracing
 ```
 <br>
 
